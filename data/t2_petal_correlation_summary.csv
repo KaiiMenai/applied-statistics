@@ -1,0 +1,5 @@
+Species,N,Pearson r,R²,p-value,Significant (p < 0.05)
+Setosa,50,0.332,0.11,0.0186,True
+Versicolor,50,0.787,0.619,1.2719e-11,True
+Virginica,50,0.322,0.104,0.0225,True
+Overall (Combined),150,0.963,0.927,4.6750e-86,True

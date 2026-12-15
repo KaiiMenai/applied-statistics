@@ -6,7 +6,6 @@ Everything needed to run the notebook is included in this repository.
 
 Guise to writing the readme (HERE)[https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes]
 
-
 - Shorrt summary:
         What the project does
         Why the project is useful
@@ -20,11 +19,13 @@ Guise to writing the readme (HERE)[https://docs.github.com/en/repositories/manag
 - AGENTS.md
 - requirements.txt
 - problems.ipynb
+- img folder - contains all figures generated from the statistical analysis.
+- data folder - contains in csv form the tables I considered to be more relevant if further analysis were to be done.
 
 ## Quick Look
 
 - You can click on [problems.ipynb] in this repo and GitHub will display it in static format.
-- You can view and run the notebook in [Google Collab]().
+- You can view and run the notebook - clone first - details below.
 - You cn view the notebook using [nbviewer]() also.
 
 ## Running the Notebook
@@ -48,7 +49,7 @@ The notebook depends on the [numpy]() package, the [matplotlib]() package...
 
 ## About the Notebook
 
-The notebook focuses on...
+The notebook focuses on the iris dataset
 
 ## About the author
 

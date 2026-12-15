@@ -1,0 +1,7 @@
+Feature,Species Comparison,t-Statistic,p-Value,Reject Null (p < 0.05)
+Petal Length,Setosa vs Versicolor,-39.4927,5.4049e-62,True
+Petal Length,Setosa vs Virginica,-49.9862,1.5048e-71,True
+Petal Length,Versicolor vs Virginica,-12.6038,3.1788e-22,True
+Petal Width,Setosa vs Versicolor,-34.0803,3.8311e-56,True
+Petal Width,Setosa vs Virginica,-42.7858,3.2304e-65,True
+Petal Width,Versicolor vs Virginica,-14.6254,2.2304e-26,True

@@ -1,1 +1,7 @@
-PLACE REQS HERE
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+statsmodels
+jupyter

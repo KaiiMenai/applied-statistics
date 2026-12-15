@@ -1,0 +1,5 @@
+Group,Mean (cm),Std Dev (cm)
+Overall (All 150 Flowers),3.76,1.77
+Setosa,1.46,0.17
+Versicolor,4.26,0.47
+Virginica,5.55,0.55
